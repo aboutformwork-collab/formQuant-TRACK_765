@@ -1,7 +1,7 @@
 {
- "name": "FormTrack",
- "short_name": "FormTrack",
- "description": "Formwork tracking \u2013 rental, store, scope and cost",
+ "name": "FormQuant Track",
+ "short_name": "FormQuant",
+ "description": "Formwork Tracking & Control",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
